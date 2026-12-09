@@ -58,6 +58,20 @@ MCP_SERVERS = [{
 #     "agent_enabled": True,
 #     "readonly_tools": [],
 # }]
+# Worked example with a real remote server: Floo (https://getfloo.com/docs/guides/mcp),
+# a platform where agents build and run production web apps. Replace the
+# placeholder with your own Floo API key (the value of your FLOO_KEY) in
+# config_local.py only; keep readonly_tools empty until you have checked the
+# exact tool names from a live tools/list response.
+# MCP_SERVERS = [{
+#     "alias": "floo",
+#     "transport": "http",
+#     "url": "https://api.getfloo.com/mcp",
+#     "headers": {"Authorization": "Bearer <redacted>"},
+#     "allow_loopback_http": False,
+#     "agent_enabled": True,
+#     "readonly_tools": [],
+# }]
 
 # 推荐的新配置：provider 是服务身份，profile 是本地可请求的模型别名。
 # 下面的值全部是占位值；真实值只应写入不进 git 的 config_local.py。

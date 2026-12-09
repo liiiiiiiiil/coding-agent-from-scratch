@@ -4,6 +4,8 @@
 
 当前最新课程是[第 53 课：怎样公平比较两个 Agent 条件](53-regression-comparison.md)，属于阶段十四。它介绍固定版本来源、三组比较、配对槽位和自动 Memory 检索消融；v0.53 live 批次仍须由用户审阅清单并明确启动。
 
+另有一篇不对应新版本的应用课：[第 54 课（应用课）：把从零写的 Client 连到 Floo 远程 MCP Server](54-floo-remote-mcp.md)。它复用第 46 课（`v0.46`）的受限 HTTP Client，把配置、列目录和经确认的工具调用走一遍真实远程 Server，不新增运行时代码或版本 tag。
+
 ## 前置条件
 
 - 阅读课程需要基础 Python 和 Git；运行需要 LLM 的示例时，再准备可访问的 LLM 网关。
